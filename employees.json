@@ -1,0 +1,74 @@
+[
+    {
+        "id": 1,
+        "name": "Amit Shah",
+        "department": "Enginnering",
+        "salary":75000 ,
+        "joining_date": "2021-03-15"
+    },
+    {
+        "id": 2,
+        "name": "Priya Mehta",
+        "department": "Marketing",
+        "salary": 52000,
+        "joining_date": "2022-07-1"
+    },
+    {
+        "id": 3,
+        "name": "Rohit Joshi",
+        "department": "Enginnering",
+        "salary": 88000,
+        "joining_date": "2023-01-20"
+    },
+    {
+        "id": 4,
+        "name": "sneha patel",
+        "department": "hr",
+        "salary": 47000,
+        "joining_date": "2023-01-10"
+    },
+    {
+        "id": 5,
+        "name": "vikram nari",
+        "department": "marketing",
+        "salary": 61000,
+        "joining_date": "2021-09-05"
+    },
+    {
+        "id": 6,
+        "name": "anjali shingh",
+        "department": "enginnering",
+        "salary": 92000,
+        "joining_date": "2019-06-18"
+    },
+    {
+        "id": 7,
+        "name": "deepak kumar",
+        "department": "hr",
+        "salary": 45000,
+        "joining_date": "2023-05-22"
+    },
+    {
+        "id": 8,
+        "name": "pooja rao",
+        "department": "finance",
+        "salary": 69000,
+        "joining_date": "2020-02-28"
+    },
+    {
+        "id": 9,
+        "name": "arjun sharma",
+        "department": "finance",
+        "salary": 73000,
+        "joining_date": "2022-12-01"
+    },
+    {
+        "id": 10,
+        "name": "meera nambiar",
+        "department": "enginnering",
+        "salary": 81000,
+        "joining_date": "2021-07-30"
+    }
+    
+    
+]
